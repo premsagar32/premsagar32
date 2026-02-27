@@ -1,5 +1,7 @@
-# 💫 About Me:
-I’m currently working on Building a full-stack Task Manager application using Spring Boot, Spring Data JPA, and Thymeleaf.<br><br>👯 I’m looking to collaborate on Open-source Java projects or any web development initiatives involving Spring Boot and MySQL.<br><br>🤝 I’m looking for help with Advanced Spring Security implementations and optimizing database queries for larger applications.<br><br>🌱 I’m currently learning The intricacies of Full-Stack Development, specifically focusing on integrating robust Java backends with dynamic frontends.<br><br>💬 Ask me about Java, Spring Boot, or my experience building a Student Management System from scratch.<br><br>⚡ Fun fact I have a dog named Banty, and I enjoy the challenge of turning complex logic into clean, readable code.
+# 👋 Hi, I'm Prem
+Java Full-Stack Developer | B.Tech Graduate | Student Mentor
+
+I am a passionate Java developer focused on building scalable backend systems and functional web applications. My journey involves moving from core logic to enterprise frameworks, with a strong emphasis on clean code and data integrity.<br><br>👯 I’m looking to collaborate on Open-source Java projects or any web development initiatives involving Spring Boot and MySQL.<br><br>🤝 I’m looking for help with Advanced Spring Security implementations and optimizing database queries for larger applications.<br><br>🌱 I’m currently learning The intricacies of Full-Stack Development, specifically focusing on integrating robust Java backends with dynamic frontends.<br><br>💬 Ask me about Java, Spring Boot, or my experience building projects.<br><br>📫 Let's Connect! Location: Mangalagiri, Andhra Pradesh, India Goal: Open to Junior Java Developer or Full-Stack roles where I can contribute to impactful software solutions.<br><br>⚡ Fun fact I have a dog named Banty, and I enjoy the challenge of turning complex logic into clean, readable code.
 
 
 ## 🌐 Socials:
